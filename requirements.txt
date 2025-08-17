@@ -1,0 +1,8 @@
+streamlit
+folium
+networkx
+geopy
+opencv-python-headless
+qrcode
+streamlit-folium
+Pillow
